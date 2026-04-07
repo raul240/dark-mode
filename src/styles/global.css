@@ -1,0 +1,81 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--bg-page);
+  color: var(--text);
+
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN (CARD) */
+main {
+  background: var(--bg-card);
+  padding: calc(var(--spacing) * 2);
+  border-radius: var(--radius-big);
+  width: 320px;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: var(--spacing);
+
+  background: #0a0f1a;
+  border: 1px solid #333;
+  border-radius: var(--radius-small);
+
+  color: var(--text);
+
+  transition: border var(--transition-time) var(--transition-ease);
+}
+
+/* FOCUS */
+input:focus {
+  outline: none;
+  border: 1px solid var(--gradient-1);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: var(--spacing);
+
+  border: none;
+  border-radius: var(--radius-small);
+
+  font-weight: bold;
+  color: white;
+
+  background-image: linear-gradient(
+    to right,
+    var(--gradient-1),
+    var(--gradient-2)
+  );
+
+  cursor: pointer;
+
+  transition: all var(--transition-time) var(--transition-ease);
+}
+
+/* HOVER */
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

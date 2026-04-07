@@ -1,0 +1,20 @@
+:root {
+  /* CORES */
+  --bg-page: #0a0f1a;
+  --bg-card: #181f2e;
+  --text: #e6e9f0;
+
+  --gradient-1: #7c3aed;
+  --gradient-2: #10b981;
+
+  /* BORDAS */
+  --radius-small: 6px;
+  --radius-big: 16px;
+
+  /* ESPAÇAMENTO */
+  --spacing: 16px;
+
+  /* ANIMAÇÃO */
+  --transition-time: 0.3s;
+  --transition-ease: ease-in-out;
+}
